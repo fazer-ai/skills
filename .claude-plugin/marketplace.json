@@ -233,11 +233,11 @@
         "en": "Skills to operate AI VPS infrastructure: debugging, migration, backup, alerts, deployment, hardening, and observability.",
         "pt-BR": "Skills pra operar VPS de IA: debug, migração, backup, alertas, deploy, hardening e observabilidade."
       },
-      "version": "1.5.0",
+      "version": "1.6.0",
       "source": {
         "source": "npm",
         "package": "@fazer-ai-pro/fazer-ai-vps",
-        "version": "1.5.0",
+        "version": "1.6.0",
         "registry": "https://npm.fazer.ai/"
       },
       "category": "devops",
@@ -384,6 +384,24 @@
             "acesso-remoto",
             "remote-desktop",
             "docker"
+          ]
+        },
+        {
+          "name": "triagem-servidor",
+          "description": "Cria um acesso só de leitura ao servidor e faz a triagem de cada alerta com o Claude: causa provável, evidências e a correção proposta, no Discord ou na conversa, sem alterar nada no servidor.",
+          "descriptions": {
+            "en": "Creates read-only access to a server and triages each alert with Claude: probable cause, evidence and a proposed fix, in Discord or in the chat, without changing anything on the server.",
+            "pt-BR": "Cria um acesso só de leitura ao servidor e faz a triagem de cada alerta com o Claude: causa provável, evidências e a correção proposta, no Discord ou na conversa, sem alterar nada no servidor."
+          },
+          "category": "devops",
+          "tags": [
+            "triagem",
+            "alertas",
+            "logs",
+            "discord",
+            "docker",
+            "postgres",
+            "seguranca"
           ]
         }
       ]
