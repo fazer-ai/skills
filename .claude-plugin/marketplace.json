@@ -233,11 +233,11 @@
         "en": "Skills to operate AI VPS infrastructure: debugging, migration, backup, alerts, deployment, hardening, and observability.",
         "pt-BR": "Skills pra operar VPS de IA: debug, migração, backup, alertas, deploy, hardening e observabilidade."
       },
-      "version": "1.7.0",
+      "version": "1.8.0",
       "source": {
         "source": "npm",
         "package": "@fazer-ai-pro/fazer-ai-vps",
-        "version": "1.7.0",
+        "version": "1.8.0",
         "registry": "https://npm.fazer.ai/"
       },
       "category": "devops",
@@ -402,6 +402,25 @@
             "docker",
             "postgres",
             "seguranca"
+          ]
+        },
+        {
+          "name": "modelo-local",
+          "description": "Coloca um modelo aberto pra rodar na máquina do cliente (LM Studio) ou numa GPU alugada (RunPod + vLLM): calcula o que cabe na memória, sobe o modelo e mede velocidade e chamada de ferramenta. Entrega a URL e o nome do modelo pra ligar no agente.",
+          "descriptions": {
+            "en": "Runs an open model on the client's own machine (LM Studio) or on a rented GPU (RunPod + vLLM): works out what fits in memory, brings the model up and measures speed and tool calling. Ends with the URL and model name to plug into the agent.",
+            "pt-BR": "Coloca um modelo aberto pra rodar na máquina do cliente (LM Studio) ou numa GPU alugada (RunPod + vLLM): calcula o que cabe na memória, sobe o modelo e mede velocidade e chamada de ferramenta. Entrega a URL e o nome do modelo pra ligar no agente."
+          },
+          "category": "devops",
+          "tags": [
+            "llm",
+            "modelo-local",
+            "lm-studio",
+            "vllm",
+            "runpod",
+            "gpu",
+            "qwen",
+            "self-host"
           ]
         }
       ]
