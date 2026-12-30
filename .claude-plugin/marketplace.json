@@ -780,11 +780,11 @@
         "en": "Creates systems from the fazer.ai fullstack template in a private repository, brings in template updates by merge, reviews the code and takes the change to GitHub.",
         "pt-BR": "Cria sistemas a partir do template fazer.ai fullstack, em repositório privado, traz as atualizações do template por merge, revisa o código e leva a mudança até o GitHub."
       },
-      "version": "0.5.0",
+      "version": "0.5.1",
       "source": {
         "source": "npm",
         "package": "@fazer-ai-pro/fazer-ai-fullstack",
-        "version": "0.5.0",
+        "version": "0.5.1",
         "registry": "https://npm.fazer.ai/"
       },
       "category": "development",
